@@ -1,0 +1,39 @@
+name: mybuddy
+description: "A new Flutter project for Reproductive Health Education."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # State management untuk data koin & hygiene
+  provider: ^6.1.1
+  # Animasi karakter ala Pou
+  lottie: ^3.1.0
+  # Koneksi backend Laravel
+  http: ^1.2.1
+  # Font ramah anak (Quicksand/Salsa)
+  google_fonts: ^6.2.1
+  # Simpan data koin & level secara lokal
+  shared_preferences: ^2.2.3
+  # Ikon gaya iOS
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Bagian Aset: Pastikan folder ini sudah kamu buat di root proyek
+  assets:
+    - assets/animations/buddy.json
+
+  # Jika ingin menggunakan Google Fonts secara offline (opsional), 
+  # atau jika ada custom fonts tambahan, daftarkan di sini.
